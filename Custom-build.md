@@ -1,4 +1,10 @@
-Application allows you to create your own build using custom list of IIIF items. To do so, these steps are required (supposing you have cloned the repo and you're familiar with the process of creating an iOS app):
+Application allows you to create your own build using custom list of IIIF items. To do so, you have to:
+
+* be running macOS
+* own apple ID included in an apple developer program
+* clone this repository
+
+If all requirements above are met, these are steps to create your own build:
 
 1. Create a top-level IIIF Collection and make it publicly available.
 2. In file **Constants.swift** override value of _testUrl_ property for release version (line 34) so that it links to the top-level collection.
